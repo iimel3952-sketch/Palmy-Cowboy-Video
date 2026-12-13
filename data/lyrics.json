@@ -1,0 +1,19 @@
+{
+  "lyrics": [
+    {
+      "videoId": "line-dancing-tipsy",
+      "title": "Cowboy Line Dancing \u2014 Tipsy",
+      "note": "Add the real timed lyrics here, one line per timestamp. Format: [0:05] your lyric line",
+      "lines": [
+        {
+          "t": 0,
+          "text": "[Add your first lyric line here]"
+        },
+        {
+          "t": 5,
+          "text": "[Next line \u2014 edit in data/lyrics.json or on the Lyrics page]"
+        }
+      ]
+    }
+  ]
+}
