@@ -1,0 +1,10 @@
+{
+  "name": "palmy-cowboy-video",
+  "version": "1.0.0",
+  "description": "Palmy Cowboy Video \u2014 cowboy videos, Shorts and lyrics",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node test/site.test.js"
+  }
+}
